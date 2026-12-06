@@ -10,9 +10,9 @@ Marks, type, and the rules around them. Logo downloads, typography, and brand do
 
 Foreground is always the opposite of background. There is no third colour.
 
-### A PAUL V | Holdings company
+### Under PAUL V | Holdings
 
-askFinz is a subsidiary of PAUL V | Holdings — its own legal entity. Use these marks for ownership disclosures, never as a substitute for the askFinz wordmark.
+askFinz B.V. is being set up under PAUL V Holdings (planned Q1 2027).
 
 ## Related
 

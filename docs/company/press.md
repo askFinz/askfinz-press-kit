@@ -6,9 +6,9 @@ News, coverage, and partnerships. Media kit, press contact, and the latest appea
 
 ## Key points
 
-### askFinz acquires BIMDash, bringing a cloud-based 3D model viewer to askFinz Estate
+### BIMDash, held by PAUL V Holdings, to be brought into askFinz Estate
 
-askFinz has acquired BIMDash, a cloud-based BIM model checker built to cut rework and construction delays by checking models against local building codes.
+BIMDash, a cloud-based BIM model checker built to cut rework and construction delays by checking models against local building codes, is held by PAUL V Holdings and is to be brought into askFinz.
 
 ## Related
 
