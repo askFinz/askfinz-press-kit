@@ -6,7 +6,7 @@ News, coverage, and partnerships. Media kit, press contact, and the latest appea
 
 ## Key points
 
-### BIMDash, held by PAUL V Holdings, to be brought into askFinz Estate
+### BIMDash, held by PAUL V Holdings (being registered), to be brought into askFinz Estate
 
 BIMDash, a cloud-based BIM model checker built to cut rework and construction delays by checking models against local building codes, is held by PAUL V Holdings and is to be brought into askFinz.
 

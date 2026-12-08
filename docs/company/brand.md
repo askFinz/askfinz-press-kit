@@ -12,7 +12,7 @@ Foreground is always the opposite of background. There is no third colour.
 
 ### Under PAUL V | Holdings
 
-askFinz B.V. is being set up under PAUL V Holdings (planned Q1 2027).
+askFinz B.V. is being set up under PAUL V Holdings (being registered; planned Q1 2027).
 
 ## Related
 
